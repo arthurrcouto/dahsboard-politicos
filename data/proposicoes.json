@@ -1,6 +1,86 @@
 {
   "dados": [
     {
+      "id": 2660498,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660498",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6007,
+      "ano": 2026,
+      "ementa": "Veda o transporte de Ministros do Supremo Tribunal Federal em aeronaves das Forças Armadas, ressalvadas as hipóteses que especifica, e dispõe sobre o ressarcimento dos custos do transporte irregular.",
+      "dataApresentacao": "2026-11-27T18:59"
+    },
+    {
+      "id": 2660488,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660488",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6006,
+      "ano": 2026,
+      "ementa": "Veda o transporte de Ministros do Supremo Tribunal Federal em aeronaves das Forças Armadas, ressalvadas as hipóteses que especifica, e dispõe sobre o ressarcimento dos custos do transporte irregular.",
+      "dataApresentacao": "2026-11-27T16:57"
+    },
+    {
+      "id": 2660487,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660487",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6004,
+      "ano": 2026,
+      "ementa": "Institui a Política Nacional Juventude Negra Viva, de enfrentamento à violência contra a juventude negra e de promoção de seus direitos.",
+      "dataApresentacao": "2026-11-27T16:27"
+    },
+    {
+      "id": 2660486,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660486",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6003,
+      "ano": 2026,
+      "ementa": "Institui a Década Nacional das Populações Negra e Indígena.",
+      "dataApresentacao": "2026-11-27T16:22"
+    },
+    {
+      "id": 2660485,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660485",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6002,
+      "ano": 2026,
+      "ementa": "Dispõe sobre normas gerais de proteção ao toque ritual dos povos e comunidades tradicionais de matriz africana e às manifestações culturais afro-brasileiras de percussão, e estabelece garantias na atuação do poder público.",
+      "dataApresentacao": "2026-11-27T16:19"
+    },
+    {
+      "id": 2660480,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660480",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6001,
+      "ano": 2026,
+      "ementa": "Institui o Inventário Nacional dos Lugares de Memória da Escravidão e da Resistência Negra e Indígena.",
+      "dataApresentacao": "2026-11-27T16:00"
+    },
+    {
+      "id": 2660479,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660479",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6000,
+      "ano": 2026,
+      "ementa": "Dispõe sobre o reconhecimento dos terreiros e demais espaços tradicionais de matriz africana como espaços de promoção da saúde comunitária e sobre a cooperação com o Sistema Único de Saúde.",
+      "dataApresentacao": "2026-11-27T15:54"
+    },
+    {
+      "id": 2660478,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660478",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 5999,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 14.113, de 25 de dezembro de 2020, que regulamenta o Fundeb, para incluir a implementação do ensino de história e cultura afro-brasileira e indígena entre as condicionalidades da complementação da União na modalidade VAAR.",
+      "dataApresentacao": "2026-11-27T15:50"
+    },
+    {
       "id": 2660450,
       "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660450",
       "siglaTipo": "PL",
@@ -419,86 +499,6 @@
       "ano": 2026,
       "ementa": "Revoga a Lei nº 13.645, de 4 de abril de 2018, que institui o Dia Nacional do Desafio.",
       "dataApresentacao": "2026-11-24T10:58"
-    },
-    {
-      "id": 2659111,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659111",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 5951,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 6.538, de 22 de junho de 1978, para modernizar procedimentos de documentação, comprovação de postagem e entrega e disponibilização de informações no âmbito dos serviços postais.",
-      "dataApresentacao": "2026-11-24T10:58"
-    },
-    {
-      "id": 2659110,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659110",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 5950,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 14.597, de 14 de junho de 2023, para incluir as particularidades geográficas e logísticas da Amazônia Legal entre os critérios de seleção e concessão da Bolsa-Atleta.",
-      "dataApresentacao": "2026-11-24T10:58"
-    },
-    {
-      "id": 2659109,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659109",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 5949,
-      "ano": 2026,
-      "ementa": "Acrescenta o art. 26-I à Lei nº 8.080, de 19 de setembro de 1990, para instituir a Política Nacional Permanente de Telessaúde na Amazônia Legal, no âmbito do Sistema Único de Saúde.",
-      "dataApresentacao": "2026-11-24T10:58"
-    },
-    {
-      "id": 2659098,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659098",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 5947,
-      "ano": 2026,
-      "ementa": "Dispõe sobre a obrigatoriedade de implantação de sistemas de monitoramento e integração tecnológica com as forças de segurança pública nos contratos de concessão de rodovias federais.",
-      "dataApresentacao": "2026-11-24T10:18"
-    },
-    {
-      "id": 2659076,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659076",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 5946,
-      "ano": 2026,
-      "ementa": "Altera as Leis nºs 14.182, de 2021, 9.648, de 1998, e 9.991, de 2000, para tratar da conexão de centrais hidrelétricas contratadas, do despacho centralizado de aproveitamentos hidrelétricos de até 50 MW e da destinação facultativa de recursos de pesquisa e desenvolvimento ao Fundo Nacional de Desenvolvimento Científico e Tecnológico, com prioridade para projetos de eficiência energética.",
-      "dataApresentacao": "2026-11-24T06:41"
-    },
-    {
-      "id": 2659020,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659020",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 5945,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para tratar sobre o dever da Polícia Rodoviária Federal registrar e comunicar os defeitos e as condições de risco das rodovias e estradas federais aos responsáveis por sua conservação e aos governos federal e estadual.",
-      "dataApresentacao": "2026-11-23T20:16"
-    },
-    {
-      "id": 2659009,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659009",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 5944,
-      "ano": 2026,
-      "ementa": "Dispõe sobre a continuidade do acesso, da adaptação, da manutenção, do reparo e da reposição de tecnologias assistivas disponibilizadas pelo Sistema Único de Saúde às pessoas com deficiência, e acrescenta dispositivo à Lei nº 13.146, de 6 de julho de 2015.",
-      "dataApresentacao": "2026-11-23T19:38"
-    },
-    {
-      "id": 2659008,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659008",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 5943,
-      "ano": 2026,
-      "ementa": "Institui diretrizes para a prevenção e o enfrentamento de barreiras à frequência, à permanência e à participação escolar dos estudantes com deficiência e altera a Lei nº 13.146, de 6 de julho de 2015.",
-      "dataApresentacao": "2026-11-23T19:18"
     }
   ]
 }
