@@ -1,6 +1,236 @@
 {
   "dados": [
     {
+      "id": 2661729,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661729",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6082,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 14.850, de 2 de maio de 2024, que institui a Política Nacional de Qualidade do Ar, para dispor sobre o conteúdo mínimo do Plano para Episódios Críticos de Poluição do Ar e instituir o Protocolo Nacional de Resposta à Fumaça, e a Lei nº 11.947, de 16 de junho de 2009, para assegurar a alimentação escolar durante a suspensão de aulas em razão de episódio crítico de poluição do ar.",
+      "dataApresentacao": "2026-12-02T20:26"
+    },
+    {
+      "id": 2661651,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661651",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6077,
+      "ano": 2026,
+      "ementa": "Dispõe sobre a concessão de isenção do Imposto sobre Produtos Industrializados (IPI) e do Imposto sobre Operações Financeiras (IOF) na aquisição e no financiamento de veículos automotores destinados ao exercício das atribuições profissionais dos Oficiais de Justiça, e dá outras providências",
+      "dataApresentacao": "2026-12-02T19:04"
+    },
+    {
+      "id": 2661650,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661650",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6076,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 10.826, de 22 de dezembro de 2003, para simplificar a burocracia dos procedimentos administrativos de aquisição, transferência de propriedade e renovação do registro de armas de fogo, e dá outras providências.",
+      "dataApresentacao": "2026-12-02T19:01"
+    },
+    {
+      "id": 2661649,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661649",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6075,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.956, de 12 de janeiro de 2000, para autorizar, em caráter facultativo e sob condições de segurança, acessibilidade e proteção ao consumidor e ao trabalhador, o funcionamento de bombas de autosserviço aos sábados, domingos e feriados nacionais, dispensada a presença de frentista nesses períodos.",
+      "dataApresentacao": "2026-12-02T18:54"
+    },
+    {
+      "id": 2661638,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661638",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6073,
+      "ano": 2026,
+      "ementa": "Institui o Comitê Nacional de Investigação Técnico-Científica sobre Tecnologias de Modificação Ambiental, estabelece diretrizes para a investigação de seus efeitos e dá outras providências.",
+      "dataApresentacao": "2026-12-02T18:48"
+    },
+    {
+      "id": 2661637,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661637",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6072,
+      "ano": 2026,
+      "ementa": "Institui o regime permanente de renegociação de dívidas rurais de produtores afetados por eventos climáticos adversos, denominado Refis Rural Climático, e estabelece direitos de reprogramação, proteção temporária e critérios para sua aplicação.",
+      "dataApresentacao": "2026-12-02T18:40"
+    },
+    {
+      "id": 2661633,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661633",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6071,
+      "ano": 2026,
+      "ementa": "Institui o Programa Nacional de Formação Técnica Agrícola e Cooperativismo Escolar – Jovem Agro.",
+      "dataApresentacao": "2026-12-02T18:39"
+    },
+    {
+      "id": 2661632,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661632",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6070,
+      "ano": 2026,
+      "ementa": "Dispõe sobre a transparência na oferta eletrônica de passagens aéreas, veda a discriminação algorítmica de preços baseada no histórico individual de pesquisa e a utilização de padrões enganosos de interface, disciplina o consentimento para rastreamento digital e dá outras providências.",
+      "dataApresentacao": "2026-12-02T18:39"
+    },
+    {
+      "id": 2661569,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661569",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6069,
+      "ano": 2026,
+      "ementa": "Institui a proteção habitacional da pessoa idosa em situação de vulnerabilidade econômica, estabelece medidas de prevenção do desabrigo por inadimplência e de recuperação de contratos residenciais e altera as Leis nº 10.741, de 1º de outubro de 2003, nº 8.245, de 18 de outubro de 1991, e nº 9.514, de 20 de novembro de 1997.",
+      "dataApresentacao": "2026-12-02T18:18"
+    },
+    {
+      "id": 2661386,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661386",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6068,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 10.205, de 21 de março de 2001, para assegurar prioridade no transporte aéreo de sangue, hemocomponentes e amostras destinadas à segurança transfusional.",
+      "dataApresentacao": "2026-12-02T17:16"
+    },
+    {
+      "id": 2661385,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661385",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6067,
+      "ano": 2026,
+      "ementa": "Institui a Política Nacional de Intercâmbio Educacional Internacional (PNIEI), cria o Marco Regulatório do Intercâmbio Educacional e dá outras providências.",
+      "dataApresentacao": "2026-12-02T17:16"
+    },
+    {
+      "id": 2661338,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661338",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6065,
+      "ano": 2026,
+      "ementa": "Proíbe a utilização da azodicarbonamida na produção de alimentos destinados ao consumo humano e estabelece medidas de controle, fiscalização e retirada de produtos do mercado.",
+      "dataApresentacao": "2026-12-02T16:27"
+    },
+    {
+      "id": 2661336,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661336",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6064,
+      "ano": 2026,
+      "ementa": "Altera as Leis nºs 12.608, de 10 de abril de 2012, 12.340, de 1º de dezembro de 2010, 14.628, de 20 de julho de 2023, e 15.391, de 15 de abril de 2026, para instituir o Cadastro de Organizações de Resposta Solidária a Desastres e dispor sobre a participação de organizações comunitárias e da sociedade civil na preparação e na resposta a desastres.",
+      "dataApresentacao": "2026-12-02T16:23"
+    },
+    {
+      "id": 2661298,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661298",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6063,
+      "ano": 2026,
+      "ementa": "Altera o art. 40 da Lei nº 9.096, de 19 de setembro de 1995, para determinar a consignação da previsão orçamentária do Fundo Partidário no Anexo do Poder Executivo.",
+      "dataApresentacao": "2026-12-02T16:14"
+    },
+    {
+      "id": 2661288,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661288",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6062,
+      "ano": 2026,
+      "ementa": "Altera o art. 1º da Lei nº 15.077, de 27 de dezembro de 2024, para dispor sobre o prazo de regularização do cadastro biométrico exigido para benefícios da seguridade social e vedar o indeferimento, o bloqueio e a suspensão de benefícios quando a realização ou a verificação do cadastro estiver temporariamente indisponível por motivo alheio ao interessado.",
+      "dataApresentacao": "2026-12-02T15:47"
+    },
+    {
+      "id": 2661280,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661280",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6061,
+      "ano": 2026,
+      "ementa": "Institui a Política Nacional Barracão-Escola, destinada ao reconhecimento, à certificação e à formação profissional nos ofícios do carnaval e das festas populares.",
+      "dataApresentacao": "2026-12-02T14:58"
+    },
+    {
+      "id": 2661182,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661182",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6059,
+      "ano": 2026,
+      "ementa": "Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares.",
+      "dataApresentacao": "2026-12-02T12:54"
+    },
+    {
+      "id": 2661171,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661171",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6058,
+      "ano": 2026,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para instituir regime prescricional especial para os crimes de feminicídio e de vicaricídio",
+      "dataApresentacao": "2026-12-02T12:37"
+    },
+    {
+      "id": 2661158,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661158",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6057,
+      "ano": 2026,
+      "ementa": "Altera a Lei no 9.503, de 23 de setembro de 1997, o Código de Trânsito Brasileiro, para exigir a comprovação por registro fotográfico ou em vídeo das infrações de trânsito de natureza média, grave e gravíssima suscetíveis de comprovação visual.",
+      "dataApresentacao": "2026-12-02T12:10"
+    },
+    {
+      "id": 2661157,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661157",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6056,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 12.328, de 15 de setembro de 2010, para declarar feriado nacional o dia 30 de novembro, data em que se comemora o Dia Nacional do Evangélico.",
+      "dataApresentacao": "2026-12-02T12:10"
+    },
+    {
+      "id": 2661156,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661156",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6055,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), e a Lei nº 8.692, de 28 de julho de 1993, para proibir a exigência de valor mínimo na amortização extraordinária de operações de crédito e financiamentos imobiliários.",
+      "dataApresentacao": "2026-12-02T12:10"
+    },
+    {
+      "id": 2661155,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661155",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6054,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 10.216, de 6 de abril de 2001, para estabelecer diretrizes para a incorporação de medicamentos e a atualização das alternativas farmacológicas destinadas ao tratamento de transtornos mentais graves no âmbito do Sistema Único de Saúde (SUS).",
+      "dataApresentacao": "2026-12-02T12:10"
+    },
+    {
+      "id": 2661003,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661003",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6050,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), e a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para fixar em dezoito anos a idade mínima para o casamento e suprimir a possibilidade de casamento de adolescentes mediante autorização dos pais ou representantes legais ou suprimento judicial.",
+      "dataApresentacao": "2026-12-01T19:14"
+    },
+    {
       "id": 2660958,
       "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660958",
       "siglaTipo": "PL",
@@ -269,236 +499,6 @@
       "ano": 2026,
       "ementa": "Altera as Leis nº 8.213, de 24 de julho de 1991, e nº 8.742, de 7 de dezembro de 1993, para estabelecer a obrigatoriedade de comunicação prévia aos beneficiários convocados para a realização de perícia médica ou avaliação periódica, bem como para disciplinar os procedimentos de bloqueio e suspensão dos benefícios em caso de não atendimento à convocação",
       "dataApresentacao": "2026-11-30T12:03"
-    },
-    {
-      "id": 2660587,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660587",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6018,
-      "ano": 2026,
-      "ementa": "Assegura aos trabalhadores terceirizados que exerçam atividades ou operações perigosas, nos termos da Norma Regulamentadora nº 16 do Ministério do Trabalho e Emprego, o direito ao adicional de periculosidade em condições de igualdade com os empregados contratados diretamente pela empresa tomadora dos serviços, dispõe sobre a perícia técnica independente para caracterização da periculosidade e dá outras providências.",
-      "dataApresentacao": "2026-11-30T11:50"
-    },
-    {
-      "id": 2660568,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660568",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6017,
-      "ano": 2026,
-      "ementa": "Reestrutura a Carreira de Finanças e Controle e dá outras providências.",
-      "dataApresentacao": "2026-11-27T19:25"
-    },
-    {
-      "id": 2660542,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660542",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6016,
-      "ano": 2026,
-      "ementa": "Dispõe sobre a suspensão do registro e a vedação do exercício de profissões de saúde por profissional condenado por crime contra a dignidade sexual praticado contra paciente e estabelece deveres de comunicação, de consulta e de informação.",
-      "dataApresentacao": "2026-11-30T10:59"
-    },
-    {
-      "id": 2660539,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660539",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6015,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para assegurar ao Conselho Tutelar o ingresso imediato no local e o apoio policial prioritário nos casos de maus-tratos ou tortura contra criança ou adolescente.",
-      "dataApresentacao": "2026-11-30T10:57"
-    },
-    {
-      "id": 2660535,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660535",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6014,
-      "ano": 2026,
-      "ementa": "Dispõe sobre a comunicação ao titular, a reemissão sem custo e a responsabilidade das operadoras de cartões de benefício em caso de incidente de segurança que exponha dados pessoais.",
-      "dataApresentacao": "2026-11-30T10:52"
-    },
-    {
-      "id": 2660534,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660534",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6013,
-      "ano": 2026,
-      "ementa": "Institui a Política Nacional de Incentivo à Municipalização Integral do Ensino Fundamental, e altera a Lei nº 9.394, de 20 de dezembro de 1996.",
-      "dataApresentacao": "2026-11-30T10:51"
-    },
-    {
-      "id": 2660533,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660533",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6012,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 9.504, de 30 de setembro de 1997, para dispor sobre o ressarcimento ao Tesouro Nacional dos recursos do Fundo Especial de Financiamento de Campanha (FEFC) e do Fundo Partidário aplicados em candidatura extinta por renúncia sem substituição efetiva, e dá outras providências.",
-      "dataApresentacao": "2026-11-30T10:45"
-    },
-    {
-      "id": 2660527,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660527",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6011,
-      "ano": 2026,
-      "ementa": "Institui o Agosto Vermelho, mês nacional de conscientização sobre a saúde do fígado e de prevenção das doenças hepáticas, e estabelece diretrizes para ações de informação, educação e mobilização social em todo o território nacional.",
-      "dataApresentacao": "2026-11-30T09:51"
-    },
-    {
-      "id": 2660508,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660508",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6010,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 12.587, de 3 de janeiro de 2012, que institui as diretrizes da Política Nacional de Mobilidade Urbana, para incluir como diretriz o incentivo à gratuidade tarifária no transporte público coletivo no dia 20 de novembro, Dia Nacional de Zumbi e da Consciência Negra.",
-      "dataApresentacao": "2026-11-28T11:03"
-    },
-    {
-      "id": 2660506,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660506",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6009,
-      "ano": 2026,
-      "ementa": "Torna obrigatórias a gratuidade e a oferta regular do transporte público coletivo de passageiros nos dias de eleição, plebiscito ou referendo, em todo o território nacional, e altera a Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), e a Lei nº 8.429, de 2 de junho de 1992 (Lei de Improbidade Administrativa).",
-      "dataApresentacao": "2026-11-27T20:01"
-    },
-    {
-      "id": 2660498,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660498",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6007,
-      "ano": 2026,
-      "ementa": "Veda o transporte de Ministros do Supremo Tribunal Federal em aeronaves das Forças Armadas, ressalvadas as hipóteses que especifica, e dispõe sobre o ressarcimento dos custos do transporte irregular.",
-      "dataApresentacao": "2026-11-27T18:59"
-    },
-    {
-      "id": 2660488,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660488",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6006,
-      "ano": 2026,
-      "ementa": "Veda o transporte de Ministros do Supremo Tribunal Federal em aeronaves das Forças Armadas, ressalvadas as hipóteses que especifica, e dispõe sobre o ressarcimento dos custos do transporte irregular.",
-      "dataApresentacao": "2026-11-27T16:57"
-    },
-    {
-      "id": 2660487,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660487",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6004,
-      "ano": 2026,
-      "ementa": "Institui a Política Nacional Juventude Negra Viva, de enfrentamento à violência contra a juventude negra e de promoção de seus direitos.",
-      "dataApresentacao": "2026-11-27T16:27"
-    },
-    {
-      "id": 2660486,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660486",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6003,
-      "ano": 2026,
-      "ementa": "Institui a Década Nacional das Populações Negra e Indígena.",
-      "dataApresentacao": "2026-11-27T16:22"
-    },
-    {
-      "id": 2660485,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660485",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6002,
-      "ano": 2026,
-      "ementa": "Dispõe sobre normas gerais de proteção ao toque ritual dos povos e comunidades tradicionais de matriz africana e às manifestações culturais afro-brasileiras de percussão, e estabelece garantias na atuação do poder público.",
-      "dataApresentacao": "2026-11-27T16:19"
-    },
-    {
-      "id": 2660480,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660480",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6001,
-      "ano": 2026,
-      "ementa": "Institui o Inventário Nacional dos Lugares de Memória da Escravidão e da Resistência Negra e Indígena.",
-      "dataApresentacao": "2026-11-27T16:00"
-    },
-    {
-      "id": 2660479,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660479",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6000,
-      "ano": 2026,
-      "ementa": "Dispõe sobre o reconhecimento dos terreiros e demais espaços tradicionais de matriz africana como espaços de promoção da saúde comunitária e sobre a cooperação com o Sistema Único de Saúde.",
-      "dataApresentacao": "2026-11-27T15:54"
-    },
-    {
-      "id": 2660478,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660478",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 5999,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 14.113, de 25 de dezembro de 2020, que regulamenta o Fundeb, para incluir a implementação do ensino de história e cultura afro-brasileira e indígena entre as condicionalidades da complementação da União na modalidade VAAR.",
-      "dataApresentacao": "2026-11-27T15:50"
-    },
-    {
-      "id": 2660450,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660450",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 5998,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para tornar obrigatório o fornecimento de roda sobressalente e dos equipamentos necessários à sua substituição em automóveis, camionetas, caminhonetes e utilitários, vedadas a dispensa e a substituição por sistemas alternativos de reparação emergencial.",
-      "dataApresentacao": "2026-11-27T13:33"
-    },
-    {
-      "id": 2660442,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660442",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 5997,
-      "ano": 2026,
-      "ementa": "Dispõe sobre a proibição da divulgação, compartilhamento e impulsionamento de imagens e vídeos que exponham vítimas de violência física nas redes sociais e plataformas digitais, e estabelece medidas de proteção à dignidade humana.",
-      "dataApresentacao": "2026-11-27T12:16"
-    },
-    {
-      "id": 2660437,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660437",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 5996,
-      "ano": 2026,
-      "ementa": "Altera a Lei n.º 9.709, de 18 de novembro de 1998, para condicionar o aumento de salário e demais benefícios de deputados federais e senadores a realização de plebiscito.",
-      "dataApresentacao": "2026-11-27T11:58"
-    },
-    {
-      "id": 2660404,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660404",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 5995,
-      "ano": 2026,
-      "ementa": "Institui a Política Nacional de Combate à Discriminação e à Estigmatização de Povos e Comunidades em Contextos Internacionais e dá outras providências.",
-      "dataApresentacao": "2026-11-27T11:02"
-    },
-    {
-      "id": 2660396,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660396",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 5994,
-      "ano": 2026,
-      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 — Código de Processo Penal, e a Lei nº 10.406, de 10 de janeiro de 2002 — Código Civil, para disciplinar o emprego de dispositivos defensivos na proteção da propriedade privada, estabelecer presunção relativa de finalidade defensiva em caso de invasão ilícita, assegurar proteção jurídica ao proprietário, possuidor ou morador, disciplinar a utilização de registros audiovisuais como meio de prova e estabelecer regras para a reparação dos danos causados pelo invasor.",
-      "dataApresentacao": "2026-11-27T10:32"
     }
   ]
 }
