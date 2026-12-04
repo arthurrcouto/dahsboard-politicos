@@ -1948,17 +1948,6 @@
       "email": "dep.euclydespettersen@camara.leg.br"
     },
     {
-      "id": 74454,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74454",
-      "nome": "Eunício Oliveira",
-      "siglaPartido": "MDB",
-      "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36899",
-      "siglaUf": "CE",
-      "idLegislatura": 57,
-      "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/74454.jpg",
-      "email": "dep.euniciooliveira@camara.leg.br"
-    },
-    {
       "id": 178871,
       "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178871",
       "nome": "Evair Vieira de Melo",
@@ -4047,6 +4036,17 @@
       "idLegislatura": 57,
       "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204453.jpg",
       "email": "dep.nataliabonavides@camara.leg.br"
+    },
+    {
+      "id": 233218,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/233218",
+      "nome": "Nelinho Freitas",
+      "siglaPartido": "MDB",
+      "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36899",
+      "siglaUf": "CE",
+      "idLegislatura": 57,
+      "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/233218.jpg",
+      "email": "dep.nelinhofreitas@camara.leg.br"
     },
     {
       "id": 204449,
