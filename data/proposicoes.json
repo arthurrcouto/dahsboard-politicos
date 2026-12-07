@@ -1,6 +1,176 @@
 {
   "dados": [
     {
+      "id": 2662575,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662575",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6148,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.472, de 16 de julho de 1997, para vedar a exigência de prazo mínimo de permanência e a imposição de penalidades decorrentes do cancelamento antecipado de contratos de prestação de serviços de telecomunicações.",
+      "dataApresentacao": "2026-12-07T16:37"
+    },
+    {
+      "id": 2662557,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662557",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6147,
+      "ano": 2026,
+      "ementa": "Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.",
+      "dataApresentacao": "2026-12-07T15:46"
+    },
+    {
+      "id": 2662555,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662555",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6146,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para estabelecer garantias de encaminhamento profissional protegido, reconhecimento de competências e acompanhamento da permanência no trabalho de mulheres em situação de violência doméstica e familiar.",
+      "dataApresentacao": "2026-12-07T15:41"
+    },
+    {
+      "id": 2662554,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662554",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6145,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 10.826, de 22 de dezembro de 2003, para assegurar a equiparação das condições de aquisição de armas de fogo de uso particular entre os integrantes em atividade e os integrantes da reserva remunerada, reformados ou aposentados dos órgãos e instituições de segurança pública e das Forças Armadas.",
+      "dataApresentacao": "2026-12-07T15:38"
+    },
+    {
+      "id": 2662551,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662551",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6144,
+      "ano": 2026,
+      "ementa": "Dispõe sobre os padrões de qualidade, a segurança das informações e a reparação de danos decorrentes de falhas nos Serviços de Atendimento ao Consumidor das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, e altera a Lei nº 8.078, de 11 de setembro de 1990.",
+      "dataApresentacao": "2026-12-07T15:11"
+    },
+    {
+      "id": 2662550,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662550",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6143,
+      "ano": 2026,
+      "ementa": "Estabelece garantias de acesso e de resolução das demandas nos serviços de atendimento ao consumidor e altera a Lei nº 8.078, de 11 de setembro de 1990.",
+      "dataApresentacao": "2026-12-07T15:11"
+    },
+    {
+      "id": 2662549,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662549",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6142,
+      "ano": 2026,
+      "ementa": "Dispõe sobre a resposta escrita e individualizada às manifestações recebidas por ouvidorias públicas e privadas e altera as Leis nº 13.460, de 26 de junho de 2017, e nº 8.078, de 11 de setembro de 1990.",
+      "dataApresentacao": "2026-12-07T15:11"
+    },
+    {
+      "id": 2662548,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662548",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6141,
+      "ano": 2026,
+      "ementa": "Altera as Leis nº 9.394, de 20 de dezembro de 1996, e nº 14.914, de 3 de julho de 2024, para estabelecer medidas de apoio à permanência e ao retorno aos estudos de gestantes e mães.",
+      "dataApresentacao": "2026-12-07T15:11"
+    },
+    {
+      "id": 2662541,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662541",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6140,
+      "ano": 2026,
+      "ementa": "Altera o art. 331 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, para estabelecer aumento de pena quando o desacato for praticado contra agentes de segurança pública, e dá outras providências.",
+      "dataApresentacao": "2026-12-07T14:55"
+    },
+    {
+      "id": 2662539,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662539",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6139,
+      "ano": 2026,
+      "ementa": "Altera as Leis nº 13.431, de 4 de abril de 2017, e nº 12.845, de 1º de agosto de 2013, para fortalecer a prevenção da violência sexual contra crianças e adolescentes, assegurar o acompanhamento integrado dos casos e estabelecer proteção integral às meninas menores de 18 anos, inclusive em situação de gravidez.",
+      "dataApresentacao": "2026-12-07T14:43"
+    },
+    {
+      "id": 2662538,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662538",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6138,
+      "ano": 2026,
+      "ementa": "Institui comunicação eletrônica autenticada de fraudes financeiras, disciplina a retenção transitória de valores em operações não abrangidas por mecanismo específico de recuperação e estabelece procedimento judicial de rastreamento entre diferentes meios de pagamento.",
+      "dataApresentacao": "2026-12-07T14:43"
+    },
+    {
+      "id": 2662519,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662519",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6137,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para assegurar a identificação da pessoa com hemofilia ou outra coagulopatia hereditária no atendimento de urgência e emergência.",
+      "dataApresentacao": "2026-12-07T14:34"
+    },
+    {
+      "id": 2662518,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662518",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6136,
+      "ano": 2026,
+      "ementa": "Altera o art. 147-B do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aumentar a pena do crime de violência psicológica contra a mulher",
+      "dataApresentacao": "2026-12-07T14:27"
+    },
+    {
+      "id": 2662495,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662495",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6135,
+      "ano": 2026,
+      "ementa": "Regulamenta o exercício das profissões de Tecnologia da Informação, assegura a liberdade de exercício profissional, estabelece direitos, prerrogativas e garantias da categoria e dá outras providências.",
+      "dataApresentacao": "2026-12-07T13:55"
+    },
+    {
+      "id": 2662475,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662475",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6134,
+      "ano": 2026,
+      "ementa": "Dispõe sobre a vedação à autorização de reajustes, revisões ou aumentos de tarifas de serviços públicos concedidos ou permitidos pelas agências reguladoras federais.",
+      "dataApresentacao": "2026-12-07T12:53"
+    },
+    {
+      "id": 2662458,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662458",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6133,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.710, de 24 de agosto de 2018, que institui a Política Nacional de Incentivo à Produção de Cacau de Qualidade, e a Lei nº 15.404, de 8 de maio de 2026, que dispõe sobre as definições e características dos produtos derivados de cacau, para aperfeiçoar a política do cacau e disciplinar a identificação, a rotulagem e a publicidade de produtos similares a chocolate e a chocolate branco.",
+      "dataApresentacao": "2026-12-07T12:08"
+    },
+    {
+      "id": 2662455,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662455",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6132,
+      "ano": 2026,
+      "ementa": "Altera o art. 233-A da Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para dispor sobre o voto em trânsito do motorista profissional do transporte rodoviário de cargas.",
+      "dataApresentacao": "2026-12-07T11:55"
+    },
+    {
       "id": 2662401,
       "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662401",
       "siglaTipo": "PL",
@@ -329,176 +499,6 @@
       "ano": 2026,
       "ementa": "Dispõe sobre a proibição da ocultação facial em espaços públicos e locais abertos ao público, estabelece medidas destinadas à segurança pública, à identificação pessoal e à proteção da liberdade individual e dá outras providências.",
       "dataApresentacao": "2026-12-03T11:30"
-    },
-    {
-      "id": 2661873,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661873",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6091,
-      "ano": 2026,
-      "ementa": "Institui o Plano Nacional de Combate ao Analfabetismo Funcional, estabelece diretrizes para a prevenção e a recuperação de defasagens em leitura, escrita e matemática e altera a Lei nº 9.394, de 20 de dezembro de 1996.",
-      "dataApresentacao": "2026-12-03T11:30"
-    },
-    {
-      "id": 2661872,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661872",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6090,
-      "ano": 2026,
-      "ementa": "Altera a Lei de Migração para instituir termo de ciência e compromisso no ingresso de estrangeiros e disciplinar os efeitos da recusa de registro.",
-      "dataApresentacao": "2026-12-03T11:30"
-    },
-    {
-      "id": 2661871,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661871",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6089,
-      "ano": 2026,
-      "ementa": "Institui o Dia Nacional de Proteção das Mulheres contra a Violência Praticada em Nome da Sharia.",
-      "dataApresentacao": "2026-12-03T11:30"
-    },
-    {
-      "id": 2661833,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661833",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6088,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, para instituir o registro eletrônico obrigatório de veículos e peças usadas em estabelecimentos de desmonte e de comércio de peças, a comunicação deveículos com restrição e a certificação da destruição.",
-      "dataApresentacao": "2026-12-03T10:46"
-    },
-    {
-      "id": 2661832,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661832",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6087,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007, para exigir plano específico de drenagem urbana e manejo de águas pluviais dos Municípios com alagamento recorrente e condicionar a ele o acesso a transferências voluntárias e a financiamentos federais.",
-      "dataApresentacao": "2026-12-03T10:44"
-    },
-    {
-      "id": 2661828,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661828",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6086,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 4.324, de 14 de abril de 1964, para ampliar a representação federativa no Conselho Federal de Odontologia, estabelecer eleição direta de seus membros e alterar a duração dos mandatos dos Conselhos Federal e Regionais de Odontologia.",
-      "dataApresentacao": "2026-12-03T10:35"
-    },
-    {
-      "id": 2661823,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661823",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6085,
-      "ano": 2026,
-      "ementa": "Estabelece normas gerais sobre a criação, a organização, as competências, a formação, a integração, o funcionamento, o controle e a acreditação das Polícias Municipais, disciplina a transformação dos cargos das carreiras das guardas municipais e dá outras providências.",
-      "dataApresentacao": "2026-12-03T10:29"
-    },
-    {
-      "id": 2661794,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661794",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6084,
-      "ano": 2026,
-      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar a pirâmide financeira e readequar proporcionalmente as penas das fraudes praticadas contra número indeterminado de pessoas, e revoga o inciso IX do art. 2º da Lei nº 1.521, de 26 de dezembro de 1951.",
-      "dataApresentacao": "2026-12-03T10:00"
-    },
-    {
-      "id": 2661729,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661729",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6082,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 14.850, de 2 de maio de 2024, que institui a Política Nacional de Qualidade do Ar, para dispor sobre o conteúdo mínimo do Plano para Episódios Críticos de Poluição do Ar e instituir o Protocolo Nacional de Resposta à Fumaça, e a Lei nº 11.947, de 16 de junho de 2009, para assegurar a alimentação escolar durante a suspensão de aulas em razão de episódio crítico de poluição do ar.",
-      "dataApresentacao": "2026-12-02T20:26"
-    },
-    {
-      "id": 2661651,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661651",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6077,
-      "ano": 2026,
-      "ementa": "Dispõe sobre a concessão de isenção do Imposto sobre Produtos Industrializados (IPI) e do Imposto sobre Operações Financeiras (IOF) na aquisição e no financiamento de veículos automotores destinados ao exercício das atribuições profissionais dos Oficiais de Justiça, e dá outras providências",
-      "dataApresentacao": "2026-12-02T19:04"
-    },
-    {
-      "id": 2661650,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661650",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6076,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 10.826, de 22 de dezembro de 2003, para simplificar a burocracia dos procedimentos administrativos de aquisição, transferência de propriedade e renovação do registro de armas de fogo, e dá outras providências.",
-      "dataApresentacao": "2026-12-02T19:01"
-    },
-    {
-      "id": 2661649,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661649",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6075,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 9.956, de 12 de janeiro de 2000, para autorizar, em caráter facultativo e sob condições de segurança, acessibilidade e proteção ao consumidor e ao trabalhador, o funcionamento de bombas de autosserviço aos sábados, domingos e feriados nacionais, dispensada a presença de frentista nesses períodos.",
-      "dataApresentacao": "2026-12-02T18:54"
-    },
-    {
-      "id": 2661638,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661638",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6073,
-      "ano": 2026,
-      "ementa": "Institui o Comitê Nacional de Investigação Técnico-Científica sobre Tecnologias de Modificação Ambiental, estabelece diretrizes para a investigação de seus efeitos e dá outras providências.",
-      "dataApresentacao": "2026-12-02T18:48"
-    },
-    {
-      "id": 2661637,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661637",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6072,
-      "ano": 2026,
-      "ementa": "Institui o regime permanente de renegociação de dívidas rurais de produtores afetados por eventos climáticos adversos, denominado Refis Rural Climático, e estabelece direitos de reprogramação, proteção temporária e critérios para sua aplicação.",
-      "dataApresentacao": "2026-12-02T18:40"
-    },
-    {
-      "id": 2661633,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661633",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6071,
-      "ano": 2026,
-      "ementa": "Institui o Programa Nacional de Formação Técnica Agrícola e Cooperativismo Escolar – Jovem Agro.",
-      "dataApresentacao": "2026-12-02T18:39"
-    },
-    {
-      "id": 2661632,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661632",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6070,
-      "ano": 2026,
-      "ementa": "Dispõe sobre a transparência na oferta eletrônica de passagens aéreas, veda a discriminação algorítmica de preços baseada no histórico individual de pesquisa e a utilização de padrões enganosos de interface, disciplina o consentimento para rastreamento digital e dá outras providências.",
-      "dataApresentacao": "2026-12-02T18:39"
-    },
-    {
-      "id": 2661569,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661569",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6069,
-      "ano": 2026,
-      "ementa": "Institui a proteção habitacional da pessoa idosa em situação de vulnerabilidade econômica, estabelece medidas de prevenção do desabrigo por inadimplência e de recuperação de contratos residenciais e altera as Leis nº 10.741, de 1º de outubro de 2003, nº 8.245, de 18 de outubro de 1991, e nº 9.514, de 20 de novembro de 1997.",
-      "dataApresentacao": "2026-12-02T18:18"
     }
   ]
 }

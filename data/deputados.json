@@ -4038,17 +4038,6 @@
       "email": "dep.nataliabonavides@camara.leg.br"
     },
     {
-      "id": 233218,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/233218",
-      "nome": "Nelinho Freitas",
-      "siglaPartido": "MDB",
-      "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36899",
-      "siglaUf": "CE",
-      "idLegislatura": 57,
-      "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/233218.jpg",
-      "email": "dep.nelinhofreitas@camara.leg.br"
-    },
-    {
       "id": 204449,
       "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204449",
       "nome": "Nelson Barbudo",
@@ -5645,7 +5634,7 @@
     }
   ],
   "partidoMap": {
-    "MDB": 38,
+    "MDB": 37,
     "PL": 98,
     "PSDB": 17,
     "NOVO": 5,
