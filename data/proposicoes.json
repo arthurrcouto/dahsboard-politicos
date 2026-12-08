@@ -1,6 +1,256 @@
 {
   "dados": [
     {
+      "id": 2662897,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662897",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6175,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 14.129, de 29 de março de 2021, para estabelecer requisitos e prazos para a transição à criptografia pós-quântica nos serviços públicos digitais federais.",
+      "dataApresentacao": "2026-12-08T14:18"
+    },
+    {
+      "id": 2662832,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662832",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6173,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.434, de 4 de fevereiro de 1997, para assegurar financiamento específico da manutenção clínica de potenciais doadores falecidos e da preservação de órgãos e tecidos para transplante.",
+      "dataApresentacao": "2026-12-08T13:34"
+    },
+    {
+      "id": 2662810,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662810",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6172,
+      "ano": 2026,
+      "ementa": "Institui o Pacto Nacional pela Inclusão Produtiva das Juventudes.",
+      "dataApresentacao": "2026-12-08T13:06"
+    },
+    {
+      "id": 2662806,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662806",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6171,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 10.439, de 30 de abril de 2002, que institui o Dia Nacional de Prevenção e Combate à Hipertensão Arterial e dá outras providências, para incluir ações de conscientização sobre a hipertensão arterial na infância e na adolescência.",
+      "dataApresentacao": "2026-12-08T13:01"
+    },
+    {
+      "id": 2662757,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662757",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6170,
+      "ano": 2026,
+      "ementa": "Torna obrigatório o plantio de árvores nas calçadas nas obras públicas de implantação, pavimentação ou requalificação de vias urbanas e altera a Lei nº 6.766, de 19 de dezembro de 1979, para incluir a arborização das calçadas na infraestrutura básica dos loteamentos.",
+      "dataApresentacao": "2026-12-08T11:45"
+    },
+    {
+      "id": 2662755,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662755",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6169,
+      "ano": 2026,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para qualificar o homicídio cometido em razão de conflito agrário, fundiário ou socioambiental.",
+      "dataApresentacao": "2026-12-08T11:44"
+    },
+    {
+      "id": 2662748,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662748",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6168,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 10.820, de 17 de dezembro de 2003, para estabelecer limite máximo para a taxa de juros remuneratórios nas operações de empréstimo e financiamento consignado contratadas por aposentados e pensionistas do Regime Geral de Previdência Social e por titulares do Benefício de Prestação Continuada, e para estabelecer medidas de proteção da renda dos beneficiários.",
+      "dataApresentacao": "2026-12-08T11:33"
+    },
+    {
+      "id": 2662747,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662747",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6167,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 10.820, de 17 de dezembro de 2003, para estabelecer limite máximo para a taxa de juros remuneratórios nas operações de empréstimo e financiamento com desconto em folha de pagamento ou remuneração e adotar medidas destinadas à redução do custo do crédito para o trabalhador.",
+      "dataApresentacao": "2026-12-08T11:33"
+    },
+    {
+      "id": 2662746,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662746",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6166,
+      "ano": 2026,
+      "ementa": "Institui diretrizes nacionais para a avaliação orientada a resultados no estágio probatório dos servidores públicos, estabelece mecanismos de mensuração da evolução de desempenho, ganho de eficiência e rastreabilidade do processo avaliativo, e dá outras providências.",
+      "dataApresentacao": "2026-12-08T11:33"
+    },
+    {
+      "id": 2662745,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662745",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6165,
+      "ano": 2026,
+      "ementa": "Institui diretrizes nacionais para o desenvolvimento e a progressão funcional por mérito dos servidores e empregados públicos, estabelece critérios objetivos de avaliação de desempenho e dá outras providências.",
+      "dataApresentacao": "2026-12-08T11:33"
+    },
+    {
+      "id": 2662738,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662738",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6164,
+      "ano": 2026,
+      "ementa": "Institui o Programa Nacional de Acesso, Excelência e Inovação em Oncologia – PNAEO, estabelece a Rede Nacional de Referência Oncológica, dispõe sobre a organização nacional da capacidade de alta complexidade em oncologia, cria mecanismos de redução do tempo de atenção ao paciente com câncer e estabelece fonte específica de financiamento para sua implantação e expansão.",
+      "dataApresentacao": "2026-12-08T11:20"
+    },
+    {
+      "id": 2662736,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662736",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6163,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), e a Lei nº 13.303, de 30 de junho de 2016, para tornar obrigatórias, nos contratos de serviços de segurança privada, as medidas de garantia do pagamento das verbas trabalhistas dos empregados da contratada.",
+      "dataApresentacao": "2026-12-08T11:18"
+    },
+    {
+      "id": 2662735,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662735",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6162,
+      "ano": 2026,
+      "ementa": "Institui isenção de tributos federais incidentes sobre veículos de propulsão exclusivamente humana movidos a pedal, como medida de incentivo à atividade física e prevenção de doenças crônicas não transmissíveis, e dá outras providências.",
+      "dataApresentacao": "2026-12-08T11:18"
+    },
+    {
+      "id": 2662724,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662724",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6161,
+      "ano": 2026,
+      "ementa": "Institui a Lei Orgânica Nacional das Polícias Municipais - LONPM, estabelece normas gerais sobre sua criação, organização, funcionamento, garantias, direitos, deveres e plano de carreira, disciplina o ingresso por concurso público e a regra de transição para transformação de cargos das guardas municipais, define as atribuições de policiamento ostensivo e comunitário e de proteção de bens e serviços, regula o porte de arma de fogo com alteração da Lei nº 10.826, de 22 de dezembro de 2003, e dá outras providências.",
+      "dataApresentacao": "2026-12-08T11:12"
+    },
+    {
+      "id": 2662696,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662696",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6160,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 8.245, de 18 de outubro de 1991 (Lei do Inquilinato), e a Lei nº 8.009, de 29 de março de 1990, para extinguir a fiança como modalidade de garantia nos contratos de locação de imóvel urbano.",
+      "dataApresentacao": "2026-12-08T10:22"
+    },
+    {
+      "id": 2662692,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662692",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6159,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 8.245, de 18 de outubro de 1991 (Lei do Inquilinato), para assegurar ao fiador o direito de ser informado da inadimplência do locatário e de propor a ação de despejo por falta de pagamento quando o locador permanecer inerte.",
+      "dataApresentacao": "2026-12-08T10:02"
+    },
+    {
+      "id": 2662686,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662686",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6158,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para proibir a venda, a locação, a cessão e a disponibilização a crianças e adolescentes de jogos eletrônicos classificados como não recomendados para menores de 18 (dezoito) anos.",
+      "dataApresentacao": "2026-12-08T09:43"
+    },
+    {
+      "id": 2662679,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662679",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6157,
+      "ano": 2026,
+      "ementa": "Estabelece procedimentos obrigatórios de cadastramento, identificação e verificação de identidade dos entregadores de bens e mercadorias, com a finalidade de promover a segurança dos consumidores e dos profissionais de entrega",
+      "dataApresentacao": "2026-12-08T09:29"
+    },
+    {
+      "id": 2662639,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662639",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6155,
+      "ano": 2026,
+      "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+      "dataApresentacao": "2026-12-07T21:55"
+    },
+    {
+      "id": 2662627,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662627",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6154,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 8.706, de 14 de setembro de 1993, para disciplinar a destinação das contribuições sociais das empresas de locação de veículos automotores sem condutor ao SESC e ao SENAC.",
+      "dataApresentacao": "2026-12-07T18:26"
+    },
+    {
+      "id": 2662619,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662619",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6153,
+      "ano": 2026,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para excluir do texto legal a causa de isenção de pena para furtos contra ascendentes, descendentes e irmãos.",
+      "dataApresentacao": "2026-12-07T18:00"
+    },
+    {
+      "id": 2662618,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662618",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6152,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, para dispor sobre o enquadramento de crime único como associação criminosa.",
+      "dataApresentacao": "2026-12-07T18:00"
+    },
+    {
+      "id": 2662617,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662617",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6151,
+      "ano": 2026,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aumentar o prazo prescricional de crimes graves, como os hediondos, relacionados à atuação de associações e organizações criminosas, os contra a administração pública e os contra a dignidade sexual.",
+      "dataApresentacao": "2026-12-07T17:54"
+    },
+    {
+      "id": 2662614,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662614",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6150,
+      "ano": 2026,
+      "ementa": "Institui o Auxílio Menopausa e estabelece medidas de apoio às mulheres no climatério e na menopausa, e altera a Consolidação das Leis do Trabalho e a Lei nº 9.656, de 3 de junho de 1998.",
+      "dataApresentacao": "2026-12-07T17:33"
+    },
+    {
+      "id": 2662601,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662601",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6149,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), para dispor sobre a produção e a divulgação de dados sobre profissionais do magistério contratados por tempo determinado na educação básica pública e sobre a continuidade desses contratos durante o recesso e as férias escolares.",
+      "dataApresentacao": "2026-12-07T16:59"
+    },
+    {
       "id": 2662575,
       "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662575",
       "siglaTipo": "PL",
@@ -249,256 +499,6 @@
       "ano": 2026,
       "ementa": "Institui normas gerais de integração operacional, delimitação de competências, controle interno e externo, corregedorias, ouvidorias, padronização tecnológica, auditoria, transparência e fiscalização das Polícias Municipais, no âmbito do Sistema Único de Segurança Pública – Susp, e dá outras providências.",
       "dataApresentacao": "2026-12-04T10:04"
-    },
-    {
-      "id": 2662229,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662229",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6117,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para determinar a priorização da separação física dos sentidos de tráfego em trechos de rodovias federais de pista simples com histórico de colisões frontais.",
-      "dataApresentacao": "2026-12-04T10:03"
-    },
-    {
-      "id": 2662228,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662228",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6116,
-      "ano": 2026,
-      "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para prever quesito específico sobre a motivação de gênero nos julgamentos pelo Tribunal do Júri de crimes dolosos contra a  vida praticados contra mulher.",
-      "dataApresentacao": "2026-12-04T10:01"
-    },
-    {
-      "id": 2662227,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662227",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6115,
-      "ano": 2026,
-      "ementa": "Institui, nos termos do art. 24, XIX da CF,  normas gerais de organização, formação e treinamento continuado, acreditação, das policiais municipais, e dá outras providências.",
-      "dataApresentacao": "2026-12-04T09:57"
-    },
-    {
-      "id": 2662221,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662221",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6114,
-      "ano": 2026,
-      "ementa": "Estabelece as normas gerais de criação, acreditação, capacidade operacional e sustentabilidade financeira das polícias municipais; disciplina os requisitos para sua instituição e funcionamento, os procedimentos de acreditação inicial e periódica, a fiscalização, a suspensão e o cancelamento da acreditação; e dá outras providências.",
-      "dataApresentacao": "2026-12-04T09:50"
-    },
-    {
-      "id": 2662201,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662201",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6113,
-      "ano": 2026,
-      "ementa": "Estabelece normas gerais para a manutenção, suspensão, recuperação e cancelamento da acreditação das Polícias Municipais, disciplina procedimentos de fiscalização, medidas corretivas, garantias administrativas e continuidade dos serviços de segurança pública, e dá outras providências.",
-      "dataApresentacao": "2026-12-04T09:30"
-    },
-    {
-      "id": 2662200,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662200",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6112,
-      "ano": 2026,
-      "ementa": "Estabelece normas gerais de auditoria, transparência, avaliação de desempenho, prestação de contas e fiscalização institucional das Polícias Municipais, e dá outras providências.",
-      "dataApresentacao": "2026-12-04T09:24"
-    },
-    {
-      "id": 2662195,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662195",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6111,
-      "ano": 2026,
-      "ementa": "Estabelece normas gerais para a definição das competências das Polícias Municipais, disciplina a atuação nas ações de policiamento ostensivo e comunitário, a cooperação com os demais órgãos de segurança pública, o atendimento de ocorrências e a prevenção de conflitos de atribuições, e dá outras providências.",
-      "dataApresentacao": "2026-12-04T09:19"
-    },
-    {
-      "id": 2662194,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662194",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6110,
-      "ano": 2026,
-      "ementa": "Estabelece normas gerais de padronização tecnológica, interoperabilidade, comunicação operacional, registro digital de ocorrências, utilização de câmeras corporais, segurança da informação e proteção de dados aplicáveis às polícias municipais, e dá outras providências.",
-      "dataApresentacao": "2026-12-04T09:14"
-    },
-    {
-      "id": 2662193,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662193",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6109,
-      "ano": 2026,
-      "ementa": "Estabelece normas gerais sobre avaliação psicológica, investigação social, idoneidade moral, aptidão profissional e acompanhamento periódico dos integrantes das Polícias Municipais, e dá outras providências.",
-      "dataApresentacao": "2026-12-04T09:08"
-    },
-    {
-      "id": 2662191,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662191",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6108,
-      "ano": 2026,
-      "ementa": "Estabelece normas gerais para a organização, autonomia, funcionamento e fiscalização das ouvidorias das Polícias Municipais, dispõe sobre a proteção dos denunciantes, a transparência institucional e o controle social da atividade policial municipal, e dá outras providências.",
-      "dataApresentacao": "2026-12-04T08:50"
-    },
-    {
-      "id": 2662190,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662190",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6107,
-      "ano": 2026,
-      "ementa": "Estabelece normas gerais para a organização, autonomia, funcionamento, fiscalização e avaliação das corregedorias das Polícias Municipais.",
-      "dataApresentacao": "2026-12-04T08:45"
-    },
-    {
-      "id": 2662189,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662189",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6106,
-      "ano": 2026,
-      "ementa": "Dispõe sobre normas nacionais de controle, rastreabilidade, armazenamento, manutenção, utilização e fiscalização de armas de fogo, munições e equipamentos de uso da força pelas Polícias Municipais, e dá outras providências.",
-      "dataApresentacao": "2026-12-04T08:39"
-    },
-    {
-      "id": 2662187,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662187",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6105,
-      "ano": 2026,
-      "ementa": "Dispõe sobre os requisitos e procedimentos para a transformação dos cargos de Guarda Municipal em Policial Municipal, nos termos do art. 2º da Emenda Constitucional nº 142, de 2026, e dá outras providências.",
-      "dataApresentacao": "2026-12-04T08:33"
-    },
-    {
-      "id": 2662186,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662186",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6104,
-      "ano": 2026,
-      "ementa": "Estabelece normas gerais sobre dimensionamento de efetivo, infraestrutura, equipamentos e capacidade operacional das Polícias Municipais, institui o Plano de Capacidade Operacional e dispõe sobre sua avaliação para fins de acreditação.",
-      "dataApresentacao": "2026-12-04T08:23"
-    },
-    {
-      "id": 2662185,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662185",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6103,
-      "ano": 2026,
-      "ementa": "Dispõe sobre os requisitos e procedimentos para a pactuação de integração operacional das Polícias Municipais com os órgãos estaduais e federais de segurança pública, estabelece normas gerais de coordenação, comunicação, atuação conjunta e fiscalização, e dá outras providências.",
-      "dataApresentacao": "2026-12-04T08:15"
-    },
-    {
-      "id": 2662184,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662184",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6102,
-      "ano": 2026,
-      "ementa": "Estabelece normas gerais de formação, habilitação, certificação e aperfeiçoamento profissional dos integrantes das Polícias Municipais, regulamenta os parâmetros nacionais básicos de formação previstos no art. 144 da Constituição Federal e dá outras providências.",
-      "dataApresentacao": "2026-12-04T08:00"
-    },
-    {
-      "id": 2662183,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662183",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6101,
-      "ano": 2026,
-      "ementa": "Estabelece normas gerais para a acreditação inicial, necessária para a criação da polícia municipal; e a periódica para a manutenção da sua existência; institui requisitos de avaliação institucional, certificação, fiscalização e controle de conformidade, e dá outras providências.",
-      "dataApresentacao": "2026-12-04T07:53"
-    },
-    {
-      "id": 2662182,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662182",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6100,
-      "ano": 2026,
-      "ementa": "Dispõe sobre os critérios nacionais para comprovação da capacidade financeira dos Municípios que pretendam constituir e manter Polícia Municipal, nos termos do art. 144, §8º-A da Constituição Federal.",
-      "dataApresentacao": "2026-12-04T07:42"
-    },
-    {
-      "id": 2662171,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662171",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6098,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 13.483, de 21 de setembro de 2017.",
-      "dataApresentacao": "2026-12-03T18:55"
-    },
-    {
-      "id": 2662166,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662166",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6097,
-      "ano": 2026,
-      "ementa": "Estabelece direitos dos usuários e normas de integridade, transparência e concorrência nos serviços de remoção, depósito, guarda e vistoria de identificação veicular e na alienação de veículos recolhidos; e altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro.",
-      "dataApresentacao": "2026-12-03T18:33"
-    },
-    {
-      "id": 2662098,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662098",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6096,
-      "ano": 2026,
-      "ementa": "Proíbe a venda de animais domésticos de estimação em plataformas digitais de terceiros, por pessoa física e em vias públicas, feiras e eventos, disciplina a atividade do criador comercial, estabelece obrigações para provedores de aplicações de internet e dá outras providências. (Pacote Antivenda de Animais)",
-      "dataApresentacao": "2026-12-03T17:06"
-    },
-    {
-      "id": 2662086,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662086",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6095,
-      "ano": 2026,
-      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para estabelecer aumento de pena na lesão corporal cometida no âmbito de violência doméstica ou por razões da condição do sexo feminino e no homicídio doloso, quando praticados na presença física ou virtual de descendente, ascendente, dependente, enteado ou pessoa sob guarda ou responsabilidade direta da vítima, ou de pessoa menor de 14 (quatorze) anos, e para uniformizar, no mesmo sentido, causa de aumento de pena aplicável ao crime de feminicídio.",
-      "dataApresentacao": "2026-12-03T16:57"
-    },
-    {
-      "id": 2662023,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662023",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6094,
-      "ano": 2026,
-      "ementa": "Institui incentivo fiscal às doações destinadas a projetos de atenção psiquiátrica desenvolvidos por hospitais que prestem serviços ao Sistema Único de Saúde (SUS), altera a Lei nº 9.250, de 26 de dezembro de 1995, e revoga o art. 22 da Lei nº 9.532, de 10 de dezembro de 1997.",
-      "dataApresentacao": "2026-12-03T14:58"
-    },
-    {
-      "id": 2661951,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661951",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6093,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, e a Lei nº 13.756, de 12 de dezembro de 2018, para aprimorar a governança, a gestão baseada em evidências, a racionalização administrativa e a parametrização do uso de inteligência artificial no âmbito do Sistema Único de Segurança Pública, bem como para estabelecer mecanismo de indução financeira conexo a indicadores de desempenho.",
-      "dataApresentacao": "2026-12-03T13:22"
-    },
-    {
-      "id": 2661874,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661874",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6092,
-      "ano": 2026,
-      "ementa": "Dispõe sobre a proibição da ocultação facial em espaços públicos e locais abertos ao público, estabelece medidas destinadas à segurança pública, à identificação pessoal e à proteção da liberdade individual e dá outras providências.",
-      "dataApresentacao": "2026-12-03T11:30"
     }
   ]
 }
