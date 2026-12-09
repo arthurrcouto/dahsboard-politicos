@@ -190,6 +190,15 @@
       "mandato": "Titular"
     },
     {
+      "id": "5976",
+      "nome": "Eduardo Girão",
+      "partido": "NOVO",
+      "uf": "CE",
+      "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5976.jpg",
+      "email": "sen.eduardogirao@senado.leg.br",
+      "mandato": "Titular"
+    },
+    {
       "id": "3777",
       "nome": "Eduardo Gomes",
       "partido": "PL",
@@ -602,15 +611,6 @@
       "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5322.jpg",
       "email": "sen.romario@senado.leg.br",
       "mandato": "Titular"
-    },
-    {
-      "id": "5974",
-      "nome": "Sargento Reginauro",
-      "partido": "PSDB",
-      "uf": "CE",
-      "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5974.jpg",
-      "email": null,
-      "mandato": "1º Suplente"
     },
     {
       "id": "6331",
