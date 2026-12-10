@@ -3994,6 +3994,17 @@
       "email": "dep.missionariojoseolimpio@camara.leg.br"
     },
     {
+      "id": 238160,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/238160",
+      "nome": "Moaceny Félix",
+      "siglaPartido": "MDB",
+      "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36899",
+      "siglaUf": "CE",
+      "idLegislatura": 57,
+      "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/238160.jpg",
+      "email": "dep.moacenyfelix@camara.leg.br"
+    },
+    {
       "id": 178997,
       "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178997",
       "nome": "Moses Rodrigues",
@@ -5634,7 +5645,7 @@
     }
   ],
   "partidoMap": {
-    "MDB": 37,
+    "MDB": 38,
     "PL": 98,
     "PSDB": 17,
     "NOVO": 5,

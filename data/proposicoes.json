@@ -1,6 +1,106 @@
 {
   "dados": [
     {
+      "id": 2664406,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664406",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6248,
+      "ano": 2026,
+      "ementa": "Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser celebrado, anualmente, em 8 de outubro.",
+      "dataApresentacao": "2026-12-10T17:47"
+    },
+    {
+      "id": 2664382,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664382",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6246,
+      "ano": 2026,
+      "ementa": "Institui o Programa Nacional de Conversão de Pastagens Degradadas em Sistemas de Produção Agropecuários e Florestais Sustentáveis (PNCPD).",
+      "dataApresentacao": "2026-12-10T17:14"
+    },
+    {
+      "id": 2664370,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664370",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6245,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.019, de 31 de julho de 2014, para delimitar sua aplicação às parcerias com organizações da sociedade civil no âmbito da saúde pública, preservados os instrumentos de participação complementar no Sistema Único de Saúde (SUS).",
+      "dataApresentacao": "2026-12-10T16:14"
+    },
+    {
+      "id": 2664337,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664337",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6244,
+      "ano": 2026,
+      "ementa": "Altera os arts. 317 e 333 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e lhe acrescenta o art. 333-A, para tipificar a troca de emendas parlamentares e de outros recursos orçamentários por voto, abstenção, obstrução ou ausência em deliberação legislativa",
+      "dataApresentacao": "2026-12-10T15:42"
+    },
+    {
+      "id": 2664293,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664293",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6242,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 11.952, de 25 de junho de 2009, Lei nº 4.947, de 6 de abril de 1966, e a Lei 9.393, de 19 de dezembro de 1996 para admitir a regularização fundiária de ocupante que seja proprietário de imóvel rural recebido por doação de ascendente ou por herança.",
+      "dataApresentacao": "2026-12-10T14:18"
+    },
+    {
+      "id": 2664251,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664251",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6241,
+      "ano": 2026,
+      "ementa": "Institui o Dia Nacional da Mãe Atípica, a ser celebrado anualmente no dia 30 de novembro.",
+      "dataApresentacao": "2026-12-10T13:36"
+    },
+    {
+      "id": 2664209,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664209",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6239,
+      "ano": 2026,
+      "ementa": "Conceitua misoginia como conduta concreta de violência e de discriminação contra a mulher; altera a Lei nº 10.446, de 8 de maio de 2002, a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), e a Lei nº 14.541, de 3 de abril de 2023, para dispor sobre a investigação e o atendimento das vítimas de atos de misoginia; assegura as liberdades de manifestação do pensamento, de consciência, de crença e de culto; fortalece a família como núcleo de prevenção à violência doméstica e familiar; e garante o funcionamento ininterrupto das Delegacias Especializadas de Atendimento à Mulher.",
+      "dataApresentacao": "2026-12-10T11:05"
+    },
+    {
+      "id": 2664205,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664205",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6238,
+      "ano": 2026,
+      "ementa": "Dispõe sobre a verificação de anúncios patrocinados de serviços de órgãos públicos e sobre a remoção de páginas eletrônicas que imitem portais oficiais de pagamento de tributos e taxas, e altera o art. 171 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aumentar a pena da fraude eletrônica cometida mediante imitação de portal oficial.",
+      "dataApresentacao": "2026-12-10T10:58"
+    },
+    {
+      "id": 2664167,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664167",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6237,
+      "ano": 2026,
+      "ementa": "Estabelece normas gerais sobre o aviso prévio ao titular antes do encerramento de conta com saldo credor e sobre a devolução de ofício dos valores a devolver por instituições autorizadas a funcionar pelo Banco Central do Brasil.",
+      "dataApresentacao": "2026-12-10T10:56"
+    },
+    {
+      "id": 2664044,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664044",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6236,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para estabelecer medidas de proteção aos ocupantes de veículos removidos.",
+      "dataApresentacao": "2026-12-09T18:27"
+    },
+    {
       "id": 2664029,
       "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664029",
       "siglaTipo": "PL",
@@ -399,106 +499,6 @@
       "ano": 2026,
       "ementa": "Dispõe sobre a educação de jovens e adultos com deficiência e a transição para o trabalho.",
       "dataApresentacao": "2026-12-08T17:08"
-    },
-    {
-      "id": 2663020,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663020",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6187,
-      "ano": 2026,
-      "ementa": "Institui o Programa Nacional de Proteção e Autoproteção da Mulher – PROTEGE MULHER, destinado à concessão gratuita de aerossóis de extratos vegetais para defesa pessoal a mulheres vítimas de violência doméstica e familiar em situação de vulnerabilidade econômica que possuam medida protetiva de urgência vigente, e altera a Lei nº 15.474, de 23 de julho de 2026.",
-      "dataApresentacao": "2026-12-08T17:05"
-    },
-    {
-      "id": 2663018,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663018",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6186,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para estabelecer medidas destinadas a assegurar a efetividade do direito ao apoio escolar à pessoa com transtorno do espectro autista, em todos os graus de autismo, inclusive sua prestação individualizada quando necessária a sua continuidade e a vedação da transferência dos respectivos custos ao estudante ou à sua família.",
-      "dataApresentacao": "2026-12-08T17:03"
-    },
-    {
-      "id": 2662991,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662991",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6185,
-      "ano": 2026,
-      "ementa": "Dispõe sobre acessibilidade e permanência de estudantes com deficiência na educação superior",
-      "dataApresentacao": "2026-12-08T16:47"
-    },
-    {
-      "id": 2662990,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662990",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6184,
-      "ano": 2026,
-      "ementa": "Institui o Programa Nacional de Saúde Ribeirinha da Amazônia, destinado a ampliar e garantir o acesso integral aos serviços de saúde das populações ribeirinhas, especialmente nas comunidades isoladas do Estado do Amazonas.",
-      "dataApresentacao": "2026-12-08T16:43"
-    },
-    {
-      "id": 2662989,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662989",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6183,
-      "ano": 2026,
-      "ementa": "Torna obrigatório o uso de receitas médicas com imagens e símbolos para facilitar a compreensão de administração dos medicamentos por pacientes com dificuldades de leitura ou de entendimento das orientações escritas, especialmente os atendidos pelo SUS.",
-      "dataApresentacao": "2026-12-08T16:42"
-    },
-    {
-      "id": 2662986,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662986",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6182,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 14.914, de 3 de julho de 2024, que institui a Política Nacional de Assistência Estudantil (PNAES), para dispor sobre a implementação do Programa de Atenção à Saúde Mental dos Estudantes (PAS) nas redes públicas de educação básica dos Estados, do Distrito Federal e dos Municípios, mediante adesão.",
-      "dataApresentacao": "2026-12-08T16:39"
-    },
-    {
-      "id": 2662984,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662984",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6181,
-      "ano": 2026,
-      "ementa": "Institui o Programa Nacional de Água Potável e Saneamento Básico para Comunidades Ribeirinhas, destinado à implantação de sistemas adaptados às características geográficas, ambientais e sociais da Amazônia.",
-      "dataApresentacao": "2026-12-08T16:29"
-    },
-    {
-      "id": 2662982,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662982",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6180,
-      "ano": 2026,
-      "ementa": "Institui medidas de amparo às famílias de profissionais de segurança privada mortos ou incapacitados permanentemente em decorrência do exercício da atividade.",
-      "dataApresentacao": "2026-12-08T16:27"
-    },
-    {
-      "id": 2662981,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662981",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6179,
-      "ano": 2026,
-      "ementa": "Obriga as empresas de segurança privada a custear a defesa técnica do profissional de segurança privada investigado ou processado por ato praticado no exercício da atividade",
-      "dataApresentacao": "2026-12-08T16:25"
-    },
-    {
-      "id": 2662980,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662980",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6178,
-      "ano": 2026,
-      "ementa": "Assegura atendimento psicológico e dispensa remunerada ao profissional de segurança privada envolvido em ocorrência com violência ou grave ameaça no exercício da atividade.",
-      "dataApresentacao": "2026-12-08T16:21"
     }
   ]
 }
