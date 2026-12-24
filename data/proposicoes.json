@@ -1,6 +1,136 @@
 {
   "dados": [
     {
+      "id": 2668552,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668552",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6939,
+      "ano": 2026,
+      "ementa": "Institui o Programa Nacional de Aprendizagem Profissional para a Transformação Ecológica – Aprendiz Verde",
+      "dataApresentacao": "2026-12-22T23:30"
+    },
+    {
+      "id": 2668551,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668551",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6938,
+      "ano": 2026,
+      "ementa": "Institui a Política Nacional de Transição para Embalagens Sustentáveis, incentiva a utilização de embalagens reutilizáveis, recicláveis e biodegradáveis, especialmente as produzidas com fibras celulósicas, e dá outras providências.",
+      "dataApresentacao": "2026-12-22T22:59"
+    },
+    {
+      "id": 2668550,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668550",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6937,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, que dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente, e a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), para prever a figura do infrator ambiental contumaz.",
+      "dataApresentacao": "2026-12-22T22:38"
+    },
+    {
+      "id": 2668549,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668549",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6936,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.096, de 19 de setembro de 1995 (Lei dos Partidos Políticos), para dispor sobre a prevenção e o enfrentamento da violência política de gênero e de raça no âmbito intrapartidário, e a Lei nº 15.409, de 20 de maio de 2026, para incluir os condenados por violência política contra a mulher no Cadastro Nacional de Pessoas Condenadas por Violência contra a Mulher (CNVM), e a Lei nº 4.737, de 15 de julho de 1965, para incluir dirigentes e pré-candidatas na tipificação do crime de violência política contra a mulher.",
+      "dataApresentacao": "2026-12-22T22:37"
+    },
+    {
+      "id": 2668548,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668548",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6935,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 15.432, de 13 de junho de 2026, para instituir a reparação automática devida aos passageiros em casos de atraso, interrupção e acidente na prestação do serviço de transporte público coletivo.",
+      "dataApresentacao": "2026-12-22T22:13"
+    },
+    {
+      "id": 2668547,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668547",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6934,
+      "ano": 2026,
+      "ementa": "Dispõe sobre a destinação de parcela da arrecadação do Imposto Seletivo incidente sobre produtos fumígenos ao financiamento de ações e serviços públicos de saúde e de manutenção e desenvolvimento do ensino.",
+      "dataApresentacao": "2026-12-22T22:09"
+    },
+    {
+      "id": 2668546,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668546",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6933,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, para conferir prioridade na concessão de benefícios da colaboração premiada ao investigado ou acusado que auxiliar na localização de ativos financeiros de alto valor de organizações criminosas.",
+      "dataApresentacao": "2026-12-22T22:09"
+    },
+    {
+      "id": 2668545,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668545",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6932,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 3.268, de 30 de setembro de 1957, para assegurar o recebimento de comunicações anônimas de possíveis irregularidades na divulgação de especialidades e áreas de atuação médica sem o correspondente Registro de Qualificação de Especialista.",
+      "dataApresentacao": "2026-12-22T22:09"
+    },
+    {
+      "id": 2668544,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668544",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6931,
+      "ano": 2026,
+      "ementa": "Dispõe sobre o apoio ao empreendedorismo feminino e à inclusão financeira por meio de programas e dotações orçamentárias existentes, destinado ao financiamento, capacitação e apoio tecnológico a mulheres empreendedoras, e dá outras providências.",
+      "dataApresentacao": "2026-12-22T22:09"
+    },
+    {
+      "id": 2668543,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668543",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6930,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 6.259, de 30 de outubro de 1975, para estabelecer diretrizes de ampliação progressiva da vacinação contra a Mpox no âmbito do Programa Nacional de Imunizações.",
+      "dataApresentacao": "2026-12-22T22:09"
+    },
+    {
+      "id": 2668542,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668542",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6929,
+      "ano": 2026,
+      "ementa": "Dispõe sobre o apoio, por meio de programas existentes, à pesquisa, ao desenvolvimento e à implementação de tecnologias aplicadas ao esporte, à saúde do atleta e à gestão esportiva.",
+      "dataApresentacao": "2026-12-22T22:09"
+    },
+    {
+      "id": 2668540,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668540",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6928,
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 — Código de Defesa do Consumidor, e a Lei nº 13.709, de 14 de agosto de 2018 — Lei Geral de Proteção de Dados Pessoais, para estabelecer deveres proporcionais de diligência, transparência, rastreabilidade e cooperação aplicáveis a plataformas digitais e marketplaces, disciplinar hipóteses de responsabilidade por produtos e serviços ofertados por terceiros em seus ambientes virtuais e dispor sobre operações de consumo transfronteiriças.",
+      "dataApresentacao": "2026-12-22T22:09"
+    },
+    {
+      "id": 2668539,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668539",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6927,
+      "ano": 2026,
+      "ementa": "Cria o Fundo de Inovação Florestal, destinado a fomentar atividades econômicas sustentáveis baseadas em produtos florestais não madeireiros, e dá outras providências.",
+      "dataApresentacao": "2026-12-22T22:09"
+    },
+    {
       "id": 2668538,
       "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668538",
       "siglaTipo": "PL",
@@ -369,136 +499,6 @@
       "ano": 2026,
       "ementa": "Institui o Mecanismo de Reinvestimento Territorial em Prevenção Criminal, estabelece parâmetros para a mensuração dos custos e das economias efetivamente realizadas decorrentes da redução sustentável da utilização de vagas de privação de liberdade e altera as Leis nº 7.210, de 11 de julho de 1984, e nº 13.675, de 11 de junho de 2018, para fortalecer políticas territoriais de prevenção da violência e da criminalidade.",
       "dataApresentacao": "2026-12-22T22:06"
-    },
-    {
-      "id": 2668497,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668497",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6889,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 8.906, de 4 de julho de 1994, para assegurar aos advogados meios simplificados, seguros e economicamente acessíveis de acesso aos sistemas eletrônicos do Poder Judiciário.",
-      "dataApresentacao": "2026-12-22T22:06"
-    },
-    {
-      "id": 2668496,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668496",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6888,
-      "ano": 2026,
-      "ementa": "Dispõe sobre a utilização facultativa da autenticação por biometria facial, aplicativo autenticador ou identidade digital Gov.br para acesso aos sistemas eletrônicos dos tribunais pelos advogados.",
-      "dataApresentacao": "2026-12-22T22:06"
-    },
-    {
-      "id": 2668495,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668495",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6887,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 12.587, de 3 de janeiro de 2012, para estabelecer diretrizes para a instituição de Áreas de Convivência e Mobilidade de Baixa Velocidade pelos Municípios e pelo Distrito Federal.",
-      "dataApresentacao": "2026-12-22T22:06"
-    },
-    {
-      "id": 2668494,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668494",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6886,
-      "ano": 2026,
-      "ementa": "Dispõe sobre a simplificação do acesso dos advogados aos sistemas eletrônicos do Poder Judiciário, mediante autenticação por múltiplos fatores e integração com a plataforma Gov.br",
-      "dataApresentacao": "2026-12-22T22:06"
-    },
-    {
-      "id": 2668493,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668493",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6885,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 9.294, de 15 de julho de 1996, para incluir alertas sobre o risco de neuropatias ópticas, perda de visão e cegueira nas embalagens e na propaganda de produtos fumígenos e bebidas alcoólicas.",
-      "dataApresentacao": "2026-12-22T22:06"
-    },
-    {
-      "id": 2668492,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668492",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6884,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para dispor sobre as obrigações de indisponibilização de conteúdo por provedores de aplicações de internet e estabelecer salvaguardas contra a violência baseada em tecnologias de informação e inteligência artificial.",
-      "dataApresentacao": "2026-12-22T22:06"
-    },
-    {
-      "id": 2668491,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668491",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6883,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 7.716, de 5 de janeiro de 1989, com as modificações da Lei nº 14.532, de 11 de janeiro de 2023, para estabelecer causa de aumento de pena nos crimes de racismo e injúria racial quando cometidos contra lideranças femininas de comunidades quilombolas e tradicionais no exercício de suas funções defensoras de direitos.",
-      "dataApresentacao": "2026-12-22T22:06"
-    },
-    {
-      "id": 2668490,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668490",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6882,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 12.187, de 29 de dezembro de 2009, que institui a Política Nacional sobre Mudança do Clima - PNMC, para incorporar o conceito de justiça climática e prever o acesso das mulheres quilombolas, indígenas e extrativistas a serviços públicos de proteção climática.",
-      "dataApresentacao": "2026-12-22T22:06"
-    },
-    {
-      "id": 2668489,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668489",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6881,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para tornar obrigatória a inserção de alerta sobre o risco de desenvolvimento de neoplasias malignas na rotulagem de alimentos ultraprocessados e embutidos que contenham substâncias associadas ao surgimento de câncer.",
-      "dataApresentacao": "2026-12-22T22:06"
-    },
-    {
-      "id": 2668488,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668488",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6880,
-      "ano": 2026,
-      "ementa": "Institui diretrizes nacionais para o conforto térmico e a adequação bioclimática dos ambientes escolares da educação básica e altera a Lei nº 9.394, de 20 de dezembro de 1996, para incorporar condições ambientais adequadas ao padrão mínimo de qualidade do ensino.",
-      "dataApresentacao": "2026-12-22T22:06"
-    },
-    {
-      "id": 2668487,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668487",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6879,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 9.279, de 14 de maio de 1996, que regula direitos e obrigações relativos à propriedade industrial, para dispor sobre a transição do regime de exclusividade para o de licença compulsória onerosa em patentes do setor farmacêutico, excluídas as patentes dos setores do Polo Industrial de Manaus (PIM).",
-      "dataApresentacao": "2026-12-22T22:05"
-    },
-    {
-      "id": 2668486,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668486",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6878,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 12.608, de 10 de abril de 2012, e a Lei nº 12.340, de 1º de dezembro de 2010, para estabelecer diretrizes permanentes de preparação, prevenção e resposta logística a eventos hidrológicos extremos na Amazônia Legal e em municípios isolados ou de acesso crítico, e dá outras providências.",
-      "dataApresentacao": "2026-12-22T22:05"
-    },
-    {
-      "id": 2668485,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668485",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6877,
-      "ano": 2026,
-      "ementa": "Altera a Lei nº 10.216, de 6 de abril de 2001, para dispor sobre as diretrizes de desinstitucionalização e o modelo de tratamento em meio comunitário para as pessoas com transtorno mental em conflito com a lei.",
-      "dataApresentacao": "2026-12-22T22:05"
     }
   ]
 }

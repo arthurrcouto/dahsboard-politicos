@@ -4239,8 +4239,8 @@
       "id": 204553,
       "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204553",
       "nome": "Pastor Sargento Isidório",
-      "siglaPartido": "AVANTE",
-      "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36898",
+      "siglaPartido": "PODE",
+      "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36896",
       "siglaUf": "BA",
       "idLegislatura": 57,
       "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204553.jpg",
@@ -5660,10 +5660,10 @@
     "REDE": 3,
     "PSB": 17,
     "PSD": 48,
-    "PODE": 30,
+    "PODE": 31,
     "SOLIDARIEDADE": 4,
     "PSOL": 13,
-    "AVANTE": 4,
+    "AVANTE": 3,
     "PRD": 2,
     "MISSÃO": 1
   }
