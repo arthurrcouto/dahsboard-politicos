@@ -172,6 +172,15 @@
       "mandato": "Titular"
     },
     {
+      "id": "6021",
+      "nome": "Dr. Samuel Araújo",
+      "partido": "PSD",
+      "uf": "RO",
+      "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6021.jpg",
+      "email": "sen.drsamuelaraujo@senado.leg.br",
+      "mandato": "1º Suplente"
+    },
+    {
       "id": "5906",
       "nome": "Dra. Eudócia",
       "partido": "PSDB",
@@ -457,15 +466,6 @@
       "uf": "AC",
       "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador285.jpg",
       "email": "sen.marciobittar@senado.leg.br",
-      "mandato": "Titular"
-    },
-    {
-      "id": "5422",
-      "nome": "Marcos Rogério",
-      "partido": "PL",
-      "uf": "RO",
-      "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5422.jpg",
-      "email": "sen.marcosrogerio@senado.leg.br",
       "mandato": "Titular"
     },
     {
